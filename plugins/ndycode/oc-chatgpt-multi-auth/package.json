@@ -122,7 +122,7 @@
     "@openauthjs/openauth": "^0.4.3",
     "@opencode-ai/plugin": "^1.14.22",
     "@opentui/core": "0.2.6",
-    "@opentui/solid": "0.2.6",
+    "@opentui/solid": "0.9.12",
     "hono": "4.12.18",
     "solid-js": "^1.9.11",
     "web-tree-sitter": "^0.25.10",
